@@ -1,17 +1,16 @@
 <table>
-  <tr>
-    <!-- 왼쪽 영역: 70% -->
-    <td width="70%" valign="top">
+<tr>
+<td width="70%" valign="top">
 
 <h1>🧑🎓 Persona: Boris.han</h1>
 
 <table>
-  <tr><th>항목</th><th>내용</th></tr>
-  <tr><td>나이</td><td>17세</td></tr>
-  <tr><td>직업</td><td>고등학생</td></tr>
-  <tr><td>지역</td><td>경기도 파주시</td></tr>
-  <tr><td>관심사</td><td>데스크 꾸미기, PC 기기</td></tr>
-  <tr><td>생활방식</td><td>용돈으로 생활 중</td></tr>
+<tr><th>항목</th><th>내용</th></tr>
+<tr><td>나이</td><td>17세</td></tr>
+<tr><td>직업</td><td>고등학생</td></tr>
+<tr><td>지역</td><td>경기도 파주시</td></tr>
+<tr><td>관심사</td><td>데스크 꾸미기, PC 기기</td></tr>
+<tr><td>생활방식</td><td>용돈으로 생활 중</td></tr>
 </table>
 
 <hr>
@@ -31,10 +30,9 @@ PC에 관심이 많아 데스크 셋업에 관심이 정말 많습니다.<br>
 <code>#학생</code> <code>#컴덕</code> <code>#감성</code>
 </p>
 
-    </td>
+</td>
 
-    <!-- 오른쪽 영역: 30% -->
-    <td width="30%" valign="top">
+<td width="30%" valign="top">
 
 <h2>🎯 Personality Spectrum</h2>
 
@@ -49,6 +47,6 @@ PC에 관심이 많아 데스크 셋업에 관심이 정말 많습니다.<br>
 실용성 중시         | ─────●──────────         | 디자인 중시
 </pre>
 
-    </td>
-  </tr>
+</td>
+</tr>
 </table>
