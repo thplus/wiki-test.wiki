@@ -1,6 +1,6 @@
 <table>
 <tr>
-<td width="70%" valign="top">
+<td width="80%" valign="top">
 
 <h1>🧑🎓 Persona: Boris.han</h1>
 
@@ -32,7 +32,7 @@ PC에 관심이 많아 데스크 셋업에 관심이 정말 많습니다.<br>
 
 </td>
 
-<td width="30%" valign="top">
+<td width="20%" valign="top">
 
 <h2>🎯 Personality Spectrum</h2>
 
